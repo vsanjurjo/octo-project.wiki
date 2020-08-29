@@ -5,6 +5,8 @@
 ## Spring Boot REST API
 
 ### JPA
-[Part 1](https://medium.com/better-programming/building-a-spring-boot-rest-api-a-php-developers-view-part-i-6add2e794646)
-[Part 2](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-ii-7ff1e4384b0b)
-[Part 3](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-iii-integrating-mysql-database-and-jpa-81391404046a)
+* [Building a Spring Boot REST API-Part 1](https://medium.com/better-programming/building-a-spring-boot-rest-api-a-php-developers-view-part-i-6add2e794646)
+
+* [Building a Spring Boot REST API-Part 2](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-ii-7ff1e4384b0b)
+
+* [Building a Spring Boot REST API-Part 3](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-iii-integrating-mysql-database-and-jpa-81391404046a)
