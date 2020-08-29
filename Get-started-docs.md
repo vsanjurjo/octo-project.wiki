@@ -1,0 +1,10 @@
+# Some useful docs to get started with octo-project
+## Gitflow
+[Gitflow Guide (spanish)](https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=El%20flujo%20de%20trabajo%20de,de%20la%20publicaci%C3%B3n%20del%20proyecto.)
+
+## Spring Boot REST API
+
+### JPA
+[Part 1](https://medium.com/better-programming/building-a-spring-boot-rest-api-a-php-developers-view-part-i-6add2e794646)
+[Part 2](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-ii-7ff1e4384b0b)
+[Part 3](https://medium.com/better-programming/building-a-spring-boot-rest-api-part-iii-integrating-mysql-database-and-jpa-81391404046a)
