@@ -1,3 +1,3 @@
 Welcome to the octo-project wiki!
 
-Sebaaaa
+[Get Started docs](https://github.com/vsanjurjo/octo-project/wiki/Get-Started-docs)
